@@ -18,6 +18,7 @@
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
+#include "stm32f4xx_hal.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
@@ -97,6 +98,7 @@ int main(void)
     HAL_GPIO_WritePin(GPIOD,  GPIO_PIN_12, GPIO_PIN_SET);
     HAL_Delay(1000);
     HAL_GPIO_WritePin(GPIOD,  GPIO_PIN_13, GPIO_PIN_SET);
+    HAL_Delay(500);
     HAL_GPIO_WritePin(GPIOD,  GPIO_PIN_12, GPIO_PIN_RESET);
     HAL_Delay(1000);
     HAL_GPIO_WritePin(GPIOD,  GPIO_PIN_13, GPIO_PIN_RESET);
