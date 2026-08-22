@@ -18,11 +18,13 @@
 
 #include <stdint.h>
 #include<stdio.h>
+#include<string.h>
 
 int main(void)
 {
     // /* Loop forever */
 	// for(;;);
-    printf("Hellow World");
+    printf("Hello World");
     
 }
+
